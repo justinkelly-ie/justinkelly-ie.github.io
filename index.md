@@ -2,5 +2,5 @@
 layout: home
 ---
 
-## Introduction
+## Welcome
 Check out my code in the header above.
