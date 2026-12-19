@@ -1,6 +1,6 @@
 ---
-layout: default
-title: Home
+layout: home
 ---
 
-# Welcome to my site
+## Welcome
+Check out my code in the header above.
