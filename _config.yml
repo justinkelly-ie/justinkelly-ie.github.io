@@ -2,4 +2,5 @@ theme: minima
 url: "https://github.io"
 title: Finite-Science
 github_username: justinkelly-ie
-
+show_excerpts: true
+excerpt_separator: <!--more-->
