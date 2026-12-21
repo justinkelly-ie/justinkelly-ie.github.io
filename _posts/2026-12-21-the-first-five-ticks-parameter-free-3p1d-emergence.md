@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "Arc I.5 — The First Five Ticks of the Universe: Parameter-Free 3+1D Emergence and Relic Matter"
+title: "Arc I.5 — The First Five Ticks of the Universe: Parameter-Free 3+1D Emergence and Bound-Matter Residue"
 date: 2026-12-21 10:00:00 +0000
 ---
 
-Why does macroscopic space stabilize at three spatial dimensions and one time dimension rather than growing without bound or requiring a hardcoded `maxDim = 3`? In Layer 4 ([`FinSc-Physics`](https://github.com/justinkelly-ie/FinSc-Physics)), running a closed `App1` universe from the pre-time empty multiset `[]` unfolds `0D -> 1D -> 2D -> 3D` across its first three ticks, closes algebraically under antisymmetric commutators, and channels remaining quadrance into bound relic matter from Tick 4 onward.
+Why does macroscopic space stabilize at three spatial dimensions and one time dimension rather than growing without bound or requiring a hardcoded `maxDim = 3`? In Layer 4 ([`FinSc-Physics`](https://github.com/justinkelly-ie/FinSc-Physics)), running a closed `App1` universe from the pre-time empty multiset `[]` unfolds `0D -> 1D -> 2D -> 3D` across its first three ticks, closes algebraically under antisymmetric commutators, and channels remaining quadrance into bound-matter residue from Tick 4 onward.
 
 <!--more-->
 
@@ -23,9 +23,9 @@ Tracing a linear `App1` universe from **Pre-Time** (`[]`, `0D`, `Q_act = 0`) und
 Every step is documented and verified across [`FirstFiveTicksSpec.md`](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/FirstFiveTicksSpec.md), [`DimensionalExpansion.md`](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/Ticks/DimensionalExpansion.md), and individual tick chapters [`PreTime.md`](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/Ticks/PreTime.md) and [`Tick0.md`](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/Ticks/Tick0.md)–[`Tick5.md`](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/Ticks/Tick5.md).
 
 <details>
-  <summary><strong>View Verified Idris 2 Source on GitHub: FirstFiveTicksSpec.md (L23–L39)</strong> (click to expand)</summary>
+  <summary><strong>View Verified Idris 2 Source on GitHub: FirstFiveTicksSpec.md (L20–L32)</strong> (click to expand)</summary>
   <br>
-  <script src="https://emgithub.com/embed-v2.js?target=https%3A%2F%2Fgithub.com%2Fjustinkelly-ie%2FFinSc-Physics-Wiki%2Fblob%2Fmain%2FLibrary%2FWiki%2FFirstFiveTicksSpec.md%23L23-L39&style=atom-one-light&type=code&showBorder=on&showLineNumbers=on&showFileMeta=on&showFullPath=on&showCopy=on"></script>
+  <script src="https://emgithub.com/embed-v2.js?target=https%3A%2F%2Fgithub.com%2Fjustinkelly-ie%2FFinSc-Physics-Wiki%2Fblob%2Fmain%2FLibrary%2FWiki%2FFirstFiveTicksSpec.md%23L20-L32&style=atom-one-light&type=code&showBorder=on&showLineNumbers=on&showFileMeta=on&showFullPath=on&showCopy=on"></script>
 </details>
 
 Three spatial dimensions and one causal tick direction thus emerge as a theorem of coupled 2-key commutator closure rather than an arbitrary input parameter.
@@ -34,7 +34,7 @@ Three spatial dimensions and one causal tick direction thus emerge as a theorem 
 
 Once macroscopic space closes at `3+1` dimensions, the universe still holds active quadrance and causal load. Without a mechanism to redirect that energy, expansion would either stall artificially or blow up.
 
-At **Tick 4** and **Tick 5** (charted in the [`FinSc-Physics-Wiki` README](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/README.md)), active radiation quadrance cools (`Q_act: 221 -> 86 -> 77`) while exothermic condensation locks `8` balanced Shape 5 bound-matter relics (`Q_rel = 76` across `X` and `Y`), preserving net sum `0` and balanced dipoles throughout. Across amplitude scales, a single-quantum seed (`amp = 1`) stays a linear `1D` wave with zero relics, whereas macroscopic seeds (`amp = 10` to `10000`) all unfold `0D -> 1D -> 2D -> 3D` and condense scale-invariant relic matter.
+At **Tick 4** and **Tick 5** (charted in the [`FinSc-Physics-Wiki` README](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/README.md)), active radiation quadrance cools (`Q_act: 221 -> 86 -> 77`) while exothermic condensation locks `8` balanced bound-matter residue entries (`Q_res = 76` across `X` and `Y`), preserving net sum `0` and balanced dipoles throughout. Across amplitude scales, a single-quantum seed (`amp = 1`) stays a linear `1D` wave with zero residue, whereas macroscopic seeds (`amp = 10` to `10000`) all unfold `0D -> 1D -> 2D -> 3D` and condense scale-invariant bound-matter residue.
 
 Dimensional freeze-out and particle condensation therefore turn out to be two sides of the same algebraic phase transition.
 

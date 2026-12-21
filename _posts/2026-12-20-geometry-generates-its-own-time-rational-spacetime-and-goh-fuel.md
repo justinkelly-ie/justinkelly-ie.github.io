@@ -32,10 +32,10 @@ Layer 2 introduces explicit temporal horizons (`StaticTime`, `BoundedTime`, `Win
 
 Because global reductions are forbidden on `OpenFuture` streams until frozen to a bounded horizon, the geometry of the state literally generates its own finite proper time.
 
-## 3. Frame-Blind Local Evolution Inside a Linear `ClosedBox`
+## 3. Frame-Blind Local Evolution Inside a Linear `Universe`
 
 A common flaw in physical simulations is leaking observer infrastructure—fixed grid walls, camera coordinates, or logging hooks—into the state transition function itself. When the dynamics know how they are being watched, frame invariance is compromised by construction.
 
-Inside `FinSc-SpaceTime`, blind local evolution runs inside a `QTT 1`-linear `ClosedBox` handle using one universal parameter-free quadratic exchange law: retarded `1 / (2D + 1)` causal load, mutual interior pacing, and commutator-driven axis nucleation (`nextEmergentAxis` / `isAxisAlgebraClosed`), packed cleanly via a zero-tag 5-shape `Configuration` codec verified in [`SpaceDynamicsSpec.md`](https://github.com/justinkelly-ie/FinSc-SpaceTime-Wiki/blob/main/Library/Wiki/SpaceDynamicsSpec.md).
+Inside `FinSc-SpaceTime`, blind local evolution runs inside a single `QTT 1`-linear `Universe` (`ClosedBox Configuration`) handle using one universal parameter-free quadratic exchange law: retarded `1 / (2D + 1)` causal load, mutual interior pacing, and commutator-driven axis nucleation (`nextEmergentAxis` / `isAxisAlgebraClosed`), packed cleanly via a zero-tag 5-component `Configuration` codec verified in [`SpaceDynamicsSpec.md`](https://github.com/justinkelly-ie/FinSc-SpaceTime-Wiki/blob/main/Library/Wiki/SpaceDynamicsSpec.md).
 
-This strict separation creates a productive dilemma for [Part 4 — Observing a Closed Universe]({% post_url 2026-12-20-observing-a-closed-universe-without-breaking-it %}): if `ClosedBox` is linear and completely blind to frames and observers, how can we ever inspect it without consuming or perturbing it?
+This strict separation creates a productive dilemma for [Part 4 — Observing a Closed Universe]({% post_url 2026-12-20-observing-a-closed-universe-without-breaking-it %}): if `Universe` is linear and completely blind to frames and observers, how can we ever inspect it without consuming or perturbing it?
