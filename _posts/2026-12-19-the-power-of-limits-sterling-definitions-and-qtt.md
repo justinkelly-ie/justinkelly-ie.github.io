@@ -1,0 +1,50 @@
+---
+layout: post
+title: "Arc I.1 — The Power of Limits: Sterling Definitions, Quantitative Type Theory, and Finite Science"
+date: 2026-12-19 10:00:00 +0000
+---
+
+Continuum real numbers and IEEE floating-point arithmetic introduce silent approximation drift that can obscure the exact algebraic structure of a physical model. Restricting mathematics to Norman Wildberger's **Sterling Definitions** inside Idris 2's **Quantitative Type Theory (QTT)** turns physical laws into exact, compile-time-verified invariants across a four-layer core stack (`FinSc-Box`, `FinSc-SpaceTime`, `FinSc-Lens`, `FinSc-Physics`) and its 90-law physics catalog.
+
+<!--more-->
+
+*Arc I: Core Architecture · Part 1 of 5 · Next: [Part 2 — Everything Is a Box]({% post_url 2026-12-19-everything-is-a-box-hereditary-multisets-and-polynumbers %})*
+
+## 1. When Infinite Precision Hides Finite Law
+
+Standard computational science begins with a paradox: it models discrete, finite experiments using infinite-precision real numbers, only to truncate them back into lossy 64-bit floats at runtime. Over thousands of iterations, rounding errors accumulate until numerical noise masks whether a conservation law genuinely holds or merely looks close enough.
+
+Finite Science resolves this by adopting **Sterling Definitions**, a foundational principle from Norman Wildberger's finitist mathematics: a mathematical type is only well-defined when it comes with both a decidable **equality** (`Eq`) and a terminating **recognition procedure** (`Dec`). In Idris 2, boundaries are guarded by `recognizeBy` and `toSubsetBy`, ensuring untrusted payloads or malformed states are rejected constructively before entering the core algebra. Every layer in the stack publishes its own Sterling audit on GitHub:
+- [`ScienceSterlingSpec.md` (`Finite-Science-Wiki`)](https://github.com/justinkelly-ie/Finite-Science-Wiki/blob/main/Library/Wiki/ScienceSterlingSpec.md)
+- [`BoxSterlingSpec.md` (`FinSc-Box-Wiki`)](https://github.com/justinkelly-ie/FinSc-Box-Wiki/blob/main/Library/Wiki/BoxSterlingSpec.md)
+- [`SpaceSterlingSpec.md` (`FinSc-SpaceTime-Wiki`)](https://github.com/justinkelly-ie/FinSc-SpaceTime-Wiki/blob/main/Library/Wiki/SpaceSterlingSpec.md)
+- [`LensSterlingSpec.md` (`FinSc-Lens-Wiki`)](https://github.com/justinkelly-ie/FinSc-Lens-Wiki/blob/main/Library/Wiki/LensSterlingSpec.md)
+- [`PhysicsSterlingSpec.md` (`FinSc-Physics-Wiki`)](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/PhysicsSterlingSpec.md)
+
+Rather than impoverishing physics, these constructive limits strip away numerical artifacts so that exact conservation, symmetry, and causal structure stand out cleanly.
+
+## 2. Zero at Compile Time, One at Runtime — Quantitative Type Theory as Physics
+
+Even when arithmetic is exact, conventional programming languages allow state to be silently copied, dropped, or mutated during observation—making it easy for a simulation's measurement code to interfere with the system it studies. If a computational model is to mirror physical law, the type system itself should enforce both logical certainty and resource conservation.
+
+Idris 2's **Quantitative Type Theory (QTT)** provides two complementary multiplicities that map directly onto physics. Proofs of algebraic and physical identities are tagged with multiplicity `0`: the compiler checks them via `Refl` during compilation and erases them completely from the runtime binary. Conversely, closed universe handles carry multiplicity `1` (`App1`, `LPair`), guaranteeing at the type level that a live universe state can neither be cloned nor silently discarded.
+
+<details>
+  <summary><strong>View Verified Idris 2 Source on GitHub: ScienceSterlingSpec.md (L25–L34)</strong> (click to expand)</summary>
+  <br>
+  <script src="https://emgithub.com/embed-v2.js?target=https%3A%2F%2Fgithub.com%2Fjustinkelly-ie%2FFinite-Science-Wiki%2Fblob%2Fmain%2FLibrary%2FWiki%2FScienceSterlingSpec.md%23L25-L34&style=atom-one-light&type=code&showBorder=on&showLineNumbers=on&showFileMeta=on&showFullPath=on&showCopy=on"></script>
+</details>
+
+By uniting `0`-erased proofs with `1`-linear state handles, QTT turns resource conservation and observational non-interference from informal conventions into compiler-enforced laws.
+
+## 3. Map of the Four-Layer Core (and Layer 5 Catalog)
+
+A monolithic physics codebase quickly tangles pure algebra, spacetime coordinates, observer frames, and physical laws into one coupled dependency graph. When every layer can import every other layer, no single theorem can be trusted independently.
+
+Finite Science enforces a strict directed acyclic graph across four core libraries topped by [`Finite-Science`](https://github.com/justinkelly-ie/Finite-Science) and [`ScienceAuditSpec.md`](https://github.com/justinkelly-ie/Finite-Science-Wiki/blob/main/Library/Wiki/ScienceAuditSpec.md):
+1. **`FinSc-Box` (Layer 1):** Pure signed hereditary multisets and `PolyNumber` arithmetic, with zero physics terminology.
+2. **`FinSc-SpaceTime` (Layer 2):** Rational trigonometry, `GohSpread` horizons, and frame-blind `1`-linear local dynamics.
+3. **`FinSc-Lens` (Layer 3):** Non-perturbing `ExternalLens` observers, horizons, and multi-observer `BlackBoxLab` experiments.
+4. **`FinSc-Physics` (Layer 4):** Variational mechanics, gauge/spin holonomy, conservation laws, and `0D -> 3+1D` cosmic emergence, extended above the core by the optional 90-law Layer 5 catalog (`FinSc-Action-Dynamics`).
+
+Each library owns its own companion `*-Wiki` repository of literate proofs and `QuickCheck` suites, so changes to upper layers never invalidate lower-layer guarantees. That architectural discipline raises the foundational question of [Part 2 — Everything Is a Box]({% post_url 2026-12-19-everything-is-a-box-hereditary-multisets-and-polynumbers %}): what single mathematical object is expressive enough to build all four layers from scratch?
