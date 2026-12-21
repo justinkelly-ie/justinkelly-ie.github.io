@@ -8,7 +8,7 @@ Why does macroscopic space stabilize at three spatial dimensions and one time di
 
 <!--more-->
 
-*Arc I: Core Architecture · Part 5 of 5 · Prev: [Part 4 — Observing a Closed Universe]({% post_url 2026-12-20-observing-a-closed-universe-without-breaking-it %})*
+*Arc I: Core Architecture · Part 5 of 5 · Prev: [Part 4 — Observing a Closed Universe]({% post_url 2026-12-20-observing-a-closed-universe-without-breaking-it %}) · Next: [Arc II.1 — Mechanics, Electromagnetism, and Entropy Without Continua]({% post_url 2026-12-21-mechanics-electromagnetism-and-entropy-without-continua %})*
 
 ## 1. From Pre-Time `[]` to `3+1D` Algebraic Closure (Ticks 0–3)
 
@@ -45,4 +45,4 @@ From this `3+1D` multiset substrate, Layer 4 (`FinSc-Physics`) extracts the core
 - **`GaugeSpin`:** Coordinate-free `2`-key planar blocks (`dihedron`), coupled quaternion units (`quatUnitI`, `quatUnitJ`, `quatUnitK`), grade-flip spinors, and closed-loop frame-relabeling holonomy.
 - **`Conservation`:** Antisymmetric network currents (`[diag(V), G]`), doubly-stochastic `isMagicBoxOn` operators, and exact `PolyNumber` partition ratios.
 
-These proofs are audited in [`PhysicsAuditSpec.md`](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/PhysicsAuditSpec.md), [`DihedronGeneralAlgebraSpec.md`](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/DihedronGeneralAlgebraSpec.md), and [`PhysicsSterlingSpec.md`](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/PhysicsSterlingSpec.md). Together, Layers 1–4 complete **Arc I**—and raise the natural sequel for **Arc II**: can we build **90 constructive laws of physics and 10 CODATA/PDG/Fermilab/Planck empirical benchmarks** ([`FinSc-Action-Dynamics-Wiki`](https://github.com/justinkelly-ie/FinSc-Action-Dynamics-Wiki/blob/main/README.md)) on top of this stack with **zero new data types**?
+These proofs are audited in [`PhysicsAuditSpec.md`](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/PhysicsAuditSpec.md), [`DihedronGeneralAlgebraSpec.md`](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/DihedronGeneralAlgebraSpec.md), and [`PhysicsSterlingSpec.md`](https://github.com/justinkelly-ie/FinSc-Physics-Wiki/blob/main/Library/Wiki/PhysicsSterlingSpec.md). Together, Layers 1–4 complete **Arc I**—and raise the natural sequel for [Arc II.1 — Mechanics, Electromagnetism, and Entropy Without Continua]({% post_url 2026-12-21-mechanics-electromagnetism-and-entropy-without-continua %}): can we build **90 constructive laws of physics and 10 CODATA/PDG/Fermilab/Planck empirical benchmarks** ([`FinSc-Action-Dynamics-Wiki`](https://github.com/justinkelly-ie/FinSc-Action-Dynamics-Wiki/blob/main/README.md)) on top of this stack with **zero new data types**?

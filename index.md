@@ -12,4 +12,5 @@ We demonstrate the utility of this approach with four libraries that model the '
 3. Lens - the ability to oveserve the universe model.
 4. Physics - observations of the universe, through the lens.
 
-This is sufficient to prove the laws of physics in the model. Laws are modelled as proofs. Proofs in Idris2 use Quantative Type Theory (QTT). In QTT, proofs are checked at complile time, erased at runtime.  
+This is sufficient to prove the laws of physics in the model. 
+Laws are modelled as proofs. Proofs in Idris2, use Quantative Type Theory (QTT). In QTT, proofs can be checked at complile time (when the program is building), erased at runtime (when the program is running).
