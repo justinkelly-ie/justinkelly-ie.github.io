@@ -4,7 +4,7 @@ title: "Arc I.1 — The Power of Limits: Sterling Definitions, Quantitative Type
 date: 2026-12-19 10:00:00 +0000
 ---
 
-Continuum real numbers and IEEE floating-point arithmetic introduce silent approximation drift that can obscure the exact algebraic structure of a physical model. Restricting mathematics to Norman Wildberger's **Sterling Definitions** inside Idris 2's **Quantitative Type Theory (QTT)** ([(McBride](https://personal.cis.strath.ac.uk/conor.mcbride/PlentyO-CR.pdf), [Atkey](https://bentnib.org/quantitative-type-theory.html), [Brady](https://arxiv.org/abs/2104.00480)), turns physical laws into exact, compile-time-verified invariants across a four-layer core stack (`FinSc-Box`, `FinSc-SpaceTime`, `FinSc-Lens`, `FinSc-Physics`) and its 90-law physics catalog.
+Continuum real numbers and IEEE floating-point arithmetic ([Double](https://idris2docs.sinyax.net/data/base/docs/Data.Double.html)) introduce silent approximation drift that can obscure the exact algebraic structure of a physical model. Restricting mathematics to **Sterling Definitions** (Wildberger) inside Idris 2's **Quantitative Type Theory (QTT)** ([(McBride](https://personal.cis.strath.ac.uk/conor.mcbride/PlentyO-CR.pdf), [Atkey](https://bentnib.org/quantitative-type-theory.html), [Brady](https://arxiv.org/abs/2104.00480)) turns physical laws into exact, compile-time-verified invariants across a four-layer core stack (`FinSc-Box`, `FinSc-SpaceTime`, `FinSc-Lens`, `FinSc-Physics`) and its 90-law physics catalog.
 
 <!--more-->
 
@@ -14,7 +14,7 @@ Continuum real numbers and IEEE floating-point arithmetic introduce silent appro
 
 Standard computational science begins with a paradox: it models discrete, finite experiments using infinite-precision real numbers, only to truncate them back into lossy 64-bit floats at runtime. Over thousands of iterations, rounding errors accumulate until numerical noise masks whether a conservation law genuinely holds or merely looks close enough.
 
-Finite Science resolves this by adopting **Sterling Definitions**, a foundational principle from Norman Wildberger's finitist mathematics: a mathematical type is only well-defined when it comes with both a decidable **equality** (`Eq`) and a terminating **recognition procedure** (`Dec`). In Idris 2, boundaries are guarded by `recognizeBy` and `toSubsetBy`, ensuring untrusted payloads or malformed states are rejected constructively before entering the core algebra. Every layer in the stack publishes its own Sterling audit on GitHub:
+Finite Science resolves this by avoiding the use of floating-point doubles, instead adopting **Sterling Definitions**, a foundational principle from Wildberger's finitist mathematics: a mathematical type is only well-defined when it comes with both a decidable **equality** (`Eq`) and a terminating **recognition procedure** (`Dec`). In Idris 2, boundaries are guarded by `recognizeBy` and `toSubsetBy`, ensuring untrusted payloads or malformed states are rejected constructively before entering the core algebra. Every layer in the stack publishes its own Sterling audit on GitHub:
 - [`ScienceSterlingSpec.md` (`Finite-Science-Wiki`)](https://github.com/justinkelly-ie/Finite-Science-Wiki/blob/main/Library/Wiki/ScienceSterlingSpec.md)
 - [`BoxSterlingSpec.md` (`FinSc-Box-Wiki`)](https://github.com/justinkelly-ie/FinSc-Box-Wiki/blob/main/Library/Wiki/BoxSterlingSpec.md)
 - [`SpaceSterlingSpec.md` (`FinSc-SpaceTime-Wiki`)](https://github.com/justinkelly-ie/FinSc-SpaceTime-Wiki/blob/main/Library/Wiki/SpaceSterlingSpec.md)
@@ -36,6 +36,13 @@ Idris 2's **Quantitative Type Theory (QTT)** provides two complementary multipli
 </details>
 
 By uniting `0`-erased proofs with `1`-linear state handles, QTT turns resource conservation and observational non-interference from informal conventions into compiler-enforced laws.
+
+QTT `0`-erased proofs enable a residual approach to physics, if 
+>Memory is the residue of thought
+Daniel Willingham, 2009, Why Don't Students Like School? (Chapter 3, p. 79)
+and
+>A residue is what is left over of a system >after it is exposed to some form of stress.
+Barry O’Reilly, 2024, Residues: Time,Change, and Uncertainty in Software Architecture.
 
 ## 3. Map of the Four-Layer Core (and Layer 5 Catalog)
 
