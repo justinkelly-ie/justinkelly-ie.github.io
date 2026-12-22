@@ -46,6 +46,7 @@ and
 >A residue is what is left over of a system after it is exposed to some form of stress.
 
 Barry O’Reilly, 2024, Residues: Time,Change, and Uncertainty in Software Architecture. (Chapter 1, p. 7)
+
 Similarly, a physical model is the residue of 0-erased proofs of a mathmatical model.
 
 
