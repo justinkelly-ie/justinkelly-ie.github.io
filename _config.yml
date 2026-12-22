@@ -6,11 +6,13 @@ url: "https://justinkelly-ie.github.io"
 author: "Justin Kelly"
 github_username: justinkelly-ie
 
-show_excerpts: true
-excerpt_separator: <!--more-->
-
 # Theme configuration
 remote_theme: jekyll/minima
+minima:
+  show_excerpts: true
+
+excerpt_separator: <!--more-->
+
 
 # Pagination setup
 paginate: 5
