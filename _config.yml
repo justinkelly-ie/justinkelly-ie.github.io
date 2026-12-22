@@ -1,13 +1,12 @@
 title: Finite-Science
-description: "Justin Kelly — Finite Science, Real Physics and Computation"
-email: [EMAIL_ADDRESS]
+description: "Finite Science, Maths and Computation"
 baseurl: ""
 url: "https://justinkelly-ie.github.io"
 author: "Justin Kelly"
 github_username: justinkelly-ie
 
 # Theme configuration
-theme: minima
+remote_theme: jekyll/minima
 show_excerpts: true
 excerpt_separator: <!--more-->
 
