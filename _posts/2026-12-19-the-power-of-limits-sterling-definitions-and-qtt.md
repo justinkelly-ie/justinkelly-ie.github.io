@@ -42,7 +42,7 @@ QTT `0`-erased proofs enable a residual approach to physics, if
 Daniel Willingham, 2009, Why Don't Students Like School? (Chapter 3, p. 79)
 and
 >A residue is what is left over of a system >after it is exposed to some form of stress.
-Barry O’Reilly, 2024, Residues: Time,Change, and Uncertainty in Software Architecture.
+Barry O’Reilly, 2024, Residues: Time,Change, and Uncertainty in Software Architecture. (Chapter 1, p. 7)
 
 ## 3. Map of the Four-Layer Core (and Layer 5 Catalog)
 
