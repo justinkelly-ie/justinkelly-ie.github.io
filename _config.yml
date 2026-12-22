@@ -1,46 +1,29 @@
-theme: minima
-url: "https://justinkelly-ie.github.io"
-title: Finite-Science
-github_username: justinkelly-ie
-show_excerpts: true
-excerpt_separator: <!--more-->
-
-plugins: # Essential plugins
-  - jekyll-paginate  # For blog pagination
-  - jekyll-sitemap   # Automatically generate sitemap.xml
-  - jekyll-feed      # Automatically generate RSS feed
-  - jekyll-remote-theme
-  
-# Theme configuration
-theme: minima
-remote_theme: jekyll/minima
-
-# Pagination setup
-paginate: 5         # Number of posts per page
-pagination_path: /page:num/
-
-# SEO & Site settings
 title: Finite-Science
 description: "Justin Kelly — Finite Science, Real Physics and Computation"
 email: [EMAIL_ADDRESS]
 baseurl: ""
 url: "https://justinkelly-ie.github.io"
 author: "Justin Kelly"
-github_username:  justinkelly-ie
-markdown: kramdown
+github_username: justinkelly-ie
 
-kramdown:
-  math_engine: mathjax
-  extensions:
-    - footnotes
-    - smart_quotes
-    
-# Syntax highlighting
+show_excerpts: true
+excerpt_separator: <!--more-->
+
+# Theme configuration
+remote_theme: jekyll/minima
+
+# Pagination setup
+paginate: 5
+pagination_path: /page:num/
+
 plugins:
-  - jekyll-pygments
-  - jekyll-kramdown-math
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-remote-theme
 
-highlighter: pygments
 markdown: kramdown
+highlighter: rouge
 kramdown:
+  input: GFM
   math_engine: mathjax
