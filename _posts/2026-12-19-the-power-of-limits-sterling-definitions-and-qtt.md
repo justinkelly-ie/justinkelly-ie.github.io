@@ -47,7 +47,7 @@ and
 
 Barry O’Reilly, 2024, Residues: Time,Change, and Uncertainty in Software Architecture. (Chapter 1, p. 7)
 
-Similarly, a physical model is the residue of 0-erased proofs of a mathmatical model.
+Similarly, a physical model is the residue of 0-erased proofs of an underlying mathmatical model.
 
 
 ## 3. Map of the Four-Layer Core (and Layer 5 Catalog)
