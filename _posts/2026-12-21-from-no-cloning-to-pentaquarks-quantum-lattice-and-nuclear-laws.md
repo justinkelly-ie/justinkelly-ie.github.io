@@ -4,7 +4,7 @@ title: "Arc II.2 — From No-Cloning to Pentaquarks: Quantum, Condensed, and Nuc
 date: 2026-12-21 11:00:00 +0000
 ---
 
-Quantum computation, topological condensed matter, and hadron physics typically introduce complex Hilbert spaces, continuum fiber bundles, and separate type hierarchies for quarks, mesons, baryons, and nuclei. Across Laws 23–51 of [`FinSc-Action-Dynamics`](https://github.com/justinkelly-ie/FinSc-Action-Dynamics), quantum stabilizers, lattice gauge defects, and exotic multiquark states ($$X(3872)$$ and $$P_c^+$$) all reduce to the same `[+1, -1] = []` multiset cancellation introduced in Layer 1.
+Quantum computation, topological condensed matter, and hadron physics typically introduce complex Hilbert spaces, continuum fiber bundles, and separate type hierarchies for quarks, mesons, baryons, and nuclei. Across Laws 23–51 of [`FinSc-Action-Dynamics`](https://github.com/justinkelly-ie/FinSc-Action-Dynamics), quantum stabilizers, lattice gauge defects, and exotic multiquark states ($X(3872)$ and $P_c^+$) all reduce to the same `[+1, -1] = []` multiset cancellation introduced in Layer 1.
 
 <!--more-->
 
