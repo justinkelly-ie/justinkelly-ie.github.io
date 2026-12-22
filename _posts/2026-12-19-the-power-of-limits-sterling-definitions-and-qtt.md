@@ -4,7 +4,7 @@ title: "Arc I.1 — The Power of Limits: Sterling Definitions, Quantitative Type
 date: 2026-12-19 10:00:00 +0000
 ---
 
-Continuum real numbers and IEEE floating-point arithmetic introduce silent approximation drift that can obscure the exact algebraic structure of a physical model. Restricting mathematics to Norman Wildberger's **Sterling Definitions** inside Idris 2's **Quantitative Type Theory (QTT)** [('McBride')](https://personal.cis.strath.ac.uk/conor.mcbride/PlentyO-CR.pdf), [('Atkey')](https://bentnib.org/quantitative-type-theory.html), [('Brady')](https://arxiv.org/abs/2104.00480), turns physical laws into exact, compile-time-verified invariants across a four-layer core stack (`FinSc-Box`, `FinSc-SpaceTime`, `FinSc-Lens`, `FinSc-Physics`) and its 90-law physics catalog.
+Continuum real numbers and IEEE floating-point arithmetic introduce silent approximation drift that can obscure the exact algebraic structure of a physical model. Restricting mathematics to Norman Wildberger's **Sterling Definitions** inside Idris 2's **Quantitative Type Theory (QTT)** ([(McBride](https://personal.cis.strath.ac.uk/conor.mcbride/PlentyO-CR.pdf), [Atkey](https://bentnib.org/quantitative-type-theory.html), [Brady](https://arxiv.org/abs/2104.00480)), turns physical laws into exact, compile-time-verified invariants across a four-layer core stack (`FinSc-Box`, `FinSc-SpaceTime`, `FinSc-Lens`, `FinSc-Physics`) and its 90-law physics catalog.
 
 <!--more-->
 
