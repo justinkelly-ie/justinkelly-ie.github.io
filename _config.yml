@@ -7,10 +7,8 @@ author: "Justin Kelly"
 github_username: justinkelly-ie
 
 # Theme configuration
-remote_theme: jekyll/minima
-minima:
-  show_excerpts: true
-
+theme: minima
+show_excerpts: true
 excerpt_separator: <!--more-->
 
 
