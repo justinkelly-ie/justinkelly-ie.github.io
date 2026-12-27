@@ -4,7 +4,7 @@ title: "Arc I.2 — Everything Is a Box: Signed Hereditary Multisets and Exact P
 date: 2026-12-19 18:00:00 +0000
 ---
 
-Scientific software typically fragments its ontology across separate types for scalars, vectors, matrices, polynomials, and graphs. Layer 1 ([`FinSc-Box`](https://github.com/justinkelly-ie/FinSc-Box)) replaces them all with one height-cached, zero-pruning signed multiset container (`Box v k` and recursive `RecBox c`) where `[+1, -1] = []` cancellation does the algebraic heavy lifting before a single physics assumption is introduced.
+Scientific software risks fragmenting its ontology across separate types for scalars, vectors, matrices, polynomials, and graphs. Layer 1 ([`FinSc-Box`](https://github.com/justinkelly-ie/FinSc-Box)) replaces them all with one height-cached, zero-pruning signed multiset container (`Box v k` and recursive `RecBox c`) where `[+1, -1] = []` cancellation does the algebraic heavy lifting before a single physics assumption is introduced.
 
 <!--more-->
 
