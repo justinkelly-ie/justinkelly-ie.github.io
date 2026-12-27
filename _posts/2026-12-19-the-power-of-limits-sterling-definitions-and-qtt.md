@@ -4,7 +4,7 @@ title: "Arc I.1 — The Power of Limits: Sterling Definitions, Quantitative Type
 date: 2026-12-19 10:00:00 +0000
 ---
 
-Continuum real numbers and IEEE floating-point arithmetic ([Double](https://idris2docs.sinyax.net/data/base/docs/Data.Double.html)) introduce silent approximation drift that can obscure the exact algebraic structure of a physical model. Restricting mathematics to **Sterling Definitions** (Wildberger) inside Idris 2's **Quantitative Type Theory (QTT)** ([(McBride](https://personal.cis.strath.ac.uk/conor.mcbride/PlentyO-CR.pdf), [Atkey](https://bentnib.org/quantitative-type-theory.html), [Brady](https://arxiv.org/abs/2104.00480)) turns physical laws into exact, compile-time-verified invariants across a four-layer core stack (`FinSc-Box`, `FinSc-SpaceTime`, `FinSc-Lens`, `FinSc-Physics`) and its 90-law physics catalog.
+Continuum real numbers and IEEE floating-point arithmetic ([Double](https://idris2docs.sinyax.net/data/base/docs/Data.Double.html)) introduce silent approximation drift that can obscure the exact algebraic structure of a physical model. Restricting mathematics to **Sterling Definitions** (Wildberger) inside Idris 2's **Quantitative Type Theory (QTT)** ([McBride](https://personal.cis.strath.ac.uk/conor.mcbride/PlentyO-CR.pdf), [Atkey](https://bentnib.org/quantitative-type-theory.html), [Brady](https://arxiv.org/abs/2104.00480)) turns physical laws into exact, compile-time-verified invariants across a four-layer core stack (`FinSc-Box`, `FinSc-SpaceTime`, `FinSc-Lens`, `FinSc-Physics`) and its 91-law physics catalog.
 
 <!--more-->
 
@@ -37,17 +37,15 @@ Idris 2's **Quantitative Type Theory (QTT)** provides two complementary multipli
 
 By uniting `0`-erased proofs with `1`-linear state handles, QTT turns resource conservation and observational non-interference from informal conventions into compiler-enforced laws.
 
-QTT `0`-erased proofs enable a residual approach to physics, if 
->Memory is the residue of thought
+QTT `0`-erased proofs also support a *residual* view of physical law:
 
-Daniel Willingham, 2009, Why Don't Students Like School? (Chapter 3, p. 79)
-and
+> "Memory is the residue of thought."
+> — Daniel Willingham, *Why Don't Students Like School?* (2009, Chapter 3, p. 79)
 
->A residue is what is left over of a system after it is exposed to some form of stress.
+> "A residue is what is left over of a system after it is exposed to some form of stress."
+> — Barry O’Reilly, *Residues: Time, Change, and Uncertainty in Software Architecture* (2024, Chapter 1, p. 7)
 
-Barry O’Reilly, 2024, Residues: Time,Change, and Uncertainty in Software Architecture. (Chapter 1, p. 7)
-
-Similarly, a physical model is the residue of 0-erased proofs of an underlying mathmatical model.
+In the same sense, an observable physical model is the runtime residue left over after `0`-erased compile-time proofs constrain an underlying mathematical algebra.
 
 
 ## 3. Map of the Four-Layer Core (and Layer 5 Catalog)
@@ -57,7 +55,7 @@ A monolithic physics codebase quickly tangles pure algebra, spacetime coordinate
 Finite Science enforces a strict directed acyclic graph across four core libraries topped by [`Finite-Science`](https://github.com/justinkelly-ie/Finite-Science) and [`ScienceAuditSpec.md`](https://github.com/justinkelly-ie/Finite-Science-Wiki/blob/main/Library/Wiki/ScienceAuditSpec.md):
 1. **`FinSc-Box` (Layer 1):** Pure signed hereditary multisets and `PolyNumber` arithmetic, with zero physics terminology.
 2. **`FinSc-SpaceTime` (Layer 2):** Rational trigonometry, `GohSpread` horizons, and frame-blind `1`-linear local dynamics.
-3. **`FinSc-Lens` (Layer 3):** Non-perturbing `ExternalLens` observers, horizons, and multi-observer `BlackBoxLab` experiments.
-4. **`FinSc-Physics` (Layer 4):** Variational mechanics, gauge/spin holonomy, conservation laws, and `0D -> 3+1D` cosmic emergence, extended above the core by the optional 90-law Layer 5 catalog (`FinSc-Action-Dynamics`).
+3. **`FinSc-Lens` (Layer 3):** Non-perturbing `ExternalLens` observers, bounded horizons, and multi-observer linear `Universe` (`ClosedBox Configuration`) experiments.
+4. **`FinSc-Physics` (Layer 4):** Variational mechanics, gauge/spin holonomy, conservation laws, and the `FirstFiveTicks` `0D -> 3+1D` emergence trace, extended above the core by the optional 91-law Layer 5 catalog (`FinSc-Action-Dynamics`).
 
 Each library owns its own companion `*-Wiki` repository of literate proofs and `QuickCheck` suites, so changes to upper layers never invalidate lower-layer guarantees. That architectural discipline raises the foundational question of [Part 2 — Everything Is a Box]({% post_url 2026-12-19-everything-is-a-box-hereditary-multisets-and-polynumbers %}): what single mathematical object is expressive enough to build all four layers from scratch?

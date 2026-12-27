@@ -10,9 +10,11 @@ remote_theme: jekyll/minima
 show_excerpts: true
 excerpt_separator: <!--more-->
 
+header_pages:
+  - wiki.md
 
 # Pagination setup
-paginate: 5
+paginate: 20
 pagination_path: /page:num/
 
 plugins:

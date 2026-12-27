@@ -26,11 +26,11 @@ Instead, `FinSc-Box` obtains operators of arbitrary rank simply by nesting `Box`
 
 Matrix algebra and hereditary tree rewriting thus collapse into two views of the exact same multiset structure, eliminating an entire tier of redundant types.
 
-## 3. PolyNumbers as Multisets
+## 3. PolyNumbers and Symbolic Multivariate Rings as Multisets
 
 Polynomials are usually implemented as dense coefficient lists or symbolic expression trees, which require separate normalization passes and custom evaluators. Yet a univariate polynomial $\sum_{d \ge 0} c_d \alpha^d$ is nothing more than a finite multiset of monomial degrees weighted by integer coefficients.
 
-In `FinSc-Box`, `PolyNumber` is not a new `data` type at all—it is literally `RecBox BoxInt`. Multiset union (`+`) adds polynomials, Cauchy convolution (`*`) multiplies them, `derivePoly` computes exact algebraic derivatives, and `recognizePolyNumber` certifies canonical non-negative monomial keys at the Sterling boundary.
+In `FinSc-Box`, `PolyNumber` is not a new `data` type at all—it is literally `RecBox BoxInt`. Multiset union (`+`) adds polynomials, Cauchy convolution (`*`) multiplies them, `derivePoly` computes exact algebraic derivatives, and `recognizePolyNumber` certifies canonical non-negative monomial keys at the Sterling boundary. Better still, indexing `Box BoxInt` by the additive coordinate monoid `Space n` turns `Box BoxInt (Space n)` directly into the sparse multivariate polynomial ring $\mathbb{Z}[x_0, \dots, x_{n-1}]$ via `polyVar`—allowing downstream physical identities to be proved **universally for all symbolic inputs** via `QTT 0` kernel normalization (`Refl`) rather than merely tested on single numeric examples.
 
 <details>
   <summary><strong>View Verified Idris 2 Source on GitHub: PolyNumber.idr (L15–L45)</strong> (click to expand)</summary>

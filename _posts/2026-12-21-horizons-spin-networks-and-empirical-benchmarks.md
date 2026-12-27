@@ -8,7 +8,7 @@ A discrete foundation for physics succeeds only if it reaches gravitational hori
 
 <!--more-->
 
-*Arc II: The 90 Laws of Physics · Part 3 of 3 (Series 8 of 8) · Prev: [Arc II.2 — From No-Cloning to Pentaquarks]({% post_url 2026-12-21-from-no-cloning-to-pentaquarks-quantum-lattice-and-nuclear-laws %}) · Start of Series: [Arc I.1 — The Power of Limits]({% post_url 2026-12-19-the-power-of-limits-sterling-definitions-and-qtt %})*
+*Arc II: The 91 Laws of Physics · Part 3 of 3 (Series 8 of 8) · Prev: [Arc II.2 — From No-Cloning to Pentaquarks]({% post_url 2026-12-21-from-no-cloning-to-pentaquarks-quantum-lattice-and-nuclear-laws %}) · Start of Series: [Arc I.1 — The Power of Limits]({% post_url 2026-12-19-the-power-of-limits-sterling-definitions-and-qtt %})*
 
 ## 1. Degeneracy Collapse, Kerr Ergospheres, and Unitary Black Hole Evaporation (Laws 52–56)
 

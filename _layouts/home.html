@@ -9,16 +9,10 @@ layout: base
 
     {{ content }}
 
-    {% if site.paginate %}
-    {% assign posts = paginator.posts %}
-    {% else %}
-    {% assign posts = site.posts %}
-    {% endif %}
+    {% assign posts = site.posts | reverse %}
 
     {%- if posts.size > 0 -%}
-    {%- if page.list_title -%}
-    <h2 class="post-list-heading">{{ page.list_title }}</h2>
-    {%- endif -%}
+    <h2 class="post-list-heading">{{ page.list_title | default: "Series Essays (Arc I & Arc II)" }}</h2>
     <ul class="post-list">
         {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
         {%- for post in posts -%}
@@ -36,7 +30,7 @@ layout: base
         {%- endfor -%}
     </ul>
 
-    {% if site.paginate %}
+    {% if site.paginate and paginator and paginator.total_pages > 1 %}
     <div class="pager">
         <ul class="pagination">
             {%- if paginator.previous_page %}
