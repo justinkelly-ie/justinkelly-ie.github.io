@@ -4,7 +4,7 @@ title: Wiki & Proof Index
 permalink: /wiki/
 ---
 
-This page maps the **two-tier fractal documentation** of Finite Science: each high-level essay on this site links directly down to executable, compile-time-verified literate Idris 2 `.md` specifications across the five companion `*-Wiki` repositories on GitHub.
+This page maps the Finite Science documentation: each high-level essay on this site links directly down to executable, compile-time-verified literate Idris 2 `.md` specifications across the five companion `*-Wiki` repositories on GitHub.
 
 ---
 
