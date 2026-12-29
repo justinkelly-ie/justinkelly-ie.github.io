@@ -17,9 +17,9 @@ When a closed universe handle `1 u : ClosedBox s` (`Universe = ClosedBox Configu
 `FinSc-Lens` resolves this with `PureObservation`: every external measurement consumes `1 uIn` and returns a new `1 uOut` handle alongside an unrestricted readout `val : out` and an erased compile-time equality proof `0 same : uOut = uIn`. Observer perspectives—such as `zoomSpace`, `zoomTime`, and lens composition `composeExternalLens`—live entirely inside `ExternalLens` records audited in [`LensSterlingSpec.md`](https://github.com/justinkelly-ie/FinSc-Lens-Wiki/blob/main/Library/Wiki/LensSterlingSpec.md).
 
 <details>
-  <summary><strong>View Verified Idris 2 Source on GitHub: Lenses.idr (L15–L61)</strong> (click to expand)</summary>
+  <summary><strong>View Verified Idris 2 Source on GitHub: Lenses.idr (L38–L84)</strong> (click to expand)</summary>
   <br>
-  <script src="https://emgithub.com/embed-v2.js?target=https%3A%2F%2Fgithub.com%2Fjustinkelly-ie%2FFinSc-Lens%2Fblob%2Fmain%2Fsrc%2FFinScLens%2FLenses.idr%23L15-L61&style=atom-one-light&type=code&showBorder=on&showLineNumbers=on&showFileMeta=on&showFullPath=on&showCopy=on"></script>
+  <script src="https://emgithub.com/embed-v2.js?target=https%3A%2F%2Fgithub.com%2Fjustinkelly-ie%2FFinSc-Lens%2Fblob%2Fmain%2Fsrc%2FFinScLens%2FLenses.idr%23L38-L84&style=atom-one-light&type=code&showBorder=on&showLineNumbers=on&showFileMeta=on&showFullPath=on&showCopy=on"></script>
 </details>
 
 Coordinate shifts and observational readouts thus become provably non-interfering projections rather than state mutations.
