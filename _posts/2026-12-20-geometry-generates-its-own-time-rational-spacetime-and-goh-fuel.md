@@ -17,9 +17,9 @@ Classical geometry relies on Euclidean distance $\sqrt{x^2 + y^2}$ and circular 
 `FinSc-SpaceTime` replaces distance and angle with **quadrance** and **spread**—polynomial ratios over nested `Box` bilinear metrics (`blueMetric` for Euclidean space, `redMetric` for Minkowski Special Relativity, and `greenMetric` for null coordinates). Using division-free projective ratios `Proportion` (`[num : den]` excluding `[0 : 0]`), [`SpaceGeometrySpec.md`](https://github.com/justinkelly-ie/FinSc-SpaceTime-Wiki/blob/main/Library/Wiki/SpaceGeometrySpec.md) proves the Spread Law, Cross Law, and Triple Spread Law at `QTT 0` simultaneously across both Euclidean rotations and relativistic Lorentz boosts (`rotorMatrixOn`, `rotatePlanarVector`, `classifyPlaneOn`).
 
 <details>
-  <summary><strong>View Verified Idris 2 Source on GitHub: Projective.idr (L11–L35)</strong> (click to expand)</summary>
+  <summary><strong>View Verified Idris 2 Source on GitHub: Projective.idr (L12–L38)</strong> (click to expand)</summary>
   <br>
-  <script src="https://emgithub.com/embed-v2.js?target=https%3A%2F%2Fgithub.com%2Fjustinkelly-ie%2FFinSc-SpaceTime%2Fblob%2Fmain%2Fsrc%2FFinScSpaceTime%2FGeometry%2FProjective.idr%23L11-L35&style=atom-one-light&type=code&showBorder=on&showLineNumbers=on&showFileMeta=on&showFullPath=on&showCopy=on"></script>
+  <script src="https://emgithub.com/embed-v2.js?target=https%3A%2F%2Fgithub.com%2Fjustinkelly-ie%2FFinSc-SpaceTime%2Fblob%2Fmain%2Fsrc%2FFinScSpaceTime%2FGeometry%2FProjective.idr%23L12-L38&style=atom-one-light&type=code&showBorder=on&showLineNumbers=on&showFileMeta=on&showFullPath=on&showCopy=on"></script>
 </details>
 
 Geometry thereby becomes pure integer polynomial algebra, preserving exact relativistic invariants across arbitrary compositions with zero rounding drift.
@@ -28,7 +28,7 @@ Geometry thereby becomes pure integer polynomial algebra, preserving exact relat
 
 In most simulations, "time" is an arbitrary loop counter `n : Nat` supplied from outside the physics. Yet in a self-contained universe, the causal budget of an epoch should reflect the structural richness of the state itself rather than an external gas limit.
 
-Layer 2 introduces explicit temporal horizons (`StaticTime`, `BoundedTime`, `WindowedTime`, `OpenFuture`) alongside `GohSpread` factorization (`spreadZ`, `gohPsiFactor`). From the active support of a multiset state, a spread polynumber factors across its divisor lattice to determine `GohBound` step budgets, driving `paceStreamStep` and fueled `freezeStreamWith -> SolidifiedStream` reductions audited in [`SpaceSterlingSpec.md`](https://github.com/justinkelly-ie/FinSc-SpaceTime-Wiki/blob/main/Library/Wiki/SpaceSterlingSpec.md).
+Layer 2 introduces explicit temporal horizons (`StaticTime`, `BoundedTime`, `WindowedTime`, `OpenFuture`) built directly over Layer 1's Cigler–Herbig Goh spread `PolyNumber` factorization (`spreadZ`, `gohPsiFactor`). From the active support of a multiset state, a spread polynumber factors across its divisor lattice to determine `GohBound` step budgets, driving `paceStreamStep` and fueled `freezeStreamWith -> SolidifiedStream` reductions audited in [`SpaceSterlingSpec.md`](https://github.com/justinkelly-ie/FinSc-SpaceTime-Wiki/blob/main/Library/Wiki/SpaceSterlingSpec.md).
 
 Because global reductions are forbidden on `OpenFuture` streams until frozen to a bounded horizon, the geometry of the state literally generates its own finite proper time.
 

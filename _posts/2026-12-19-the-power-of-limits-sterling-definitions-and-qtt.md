@@ -48,14 +48,14 @@ QTT `0`-erased proofs also support a *residual* view of physical law:
 In the same sense, an observable physical model is the runtime residue left over after `0`-erased compile-time proofs constrain an underlying mathematical algebra.
 
 
-## 3. Map of the Four-Layer Core (and Layer 5 Catalog)
+## 3. Map of the Diamond DAG (Observer Independence by Construction)
 
-A monolithic physics codebase quickly tangles pure algebra, spacetime coordinates, observer frames, and physical laws into one coupled dependency graph. When every layer can import every other layer, no single theorem can be trusted independently.
+A monolithic physics codebase quickly tangles pure algebra, spacetime coordinates, observer frames, and physical laws into one coupled dependency graph. Worse, if intrinsic physical laws depend on observer packages, measurement infrastructure leaks into the laws themselves.
 
-Finite Science enforces a strict directed acyclic graph across four core libraries topped by [`Finite-Science`](https://github.com/justinkelly-ie/Finite-Science) and [`ScienceAuditSpec.md`](https://github.com/justinkelly-ie/Finite-Science-Wiki/blob/main/Library/Wiki/ScienceAuditSpec.md):
-1. **`FinSc-Box` (Layer 1):** Pure signed hereditary multisets and `PolyNumber` arithmetic, with zero physics terminology.
-2. **`FinSc-SpaceTime` (Layer 2):** Rational trigonometry, `GohSpread` horizons, and frame-blind `1`-linear local dynamics.
-3. **`FinSc-Lens` (Layer 3):** Non-perturbing `ExternalLens` observers, bounded horizons, and multi-observer linear `Universe` (`ClosedBox Configuration`) experiments.
-4. **`FinSc-Physics` (Layer 4):** Variational mechanics, gauge/spin holonomy, conservation laws, and the `FirstFiveTicks` `0D -> 3+1D` emergence trace, extended above the core by the optional 91-law Layer 5 catalog (`FinSc-Action-Dynamics`).
+Finite Science enforces a diamond directed acyclic graph topped by [`Finite-Science`](https://github.com/justinkelly-ie/Finite-Science) and [`ScienceAuditSpec.md`](https://github.com/justinkelly-ie/Finite-Science-Wiki/blob/main/Library/Wiki/ScienceAuditSpec.md), separating intrinsic physics from external observation right above `FinSc-SpaceTime`:
+1. **`FinSc-Box` (Layer 1):** Pure signed hereditary multisets, `PolyNumber` arithmetic, and Cigler–Herbig Goh spread divisor factorization, with zero physics terminology.
+2. **`FinSc-SpaceTime` (Layer 2):** Rational trigonometry, intrinsic `GohBound` horizons, and frame-blind 4-channel `1`-linear local dynamics.
+3. **`FinSc-Lens` (External Observer Branch):** Non-perturbing `ExternalLens` observers (`homogPolyLens`), bounded horizons, and multi-observer linear `Universe` (`ClosedBox Configuration`) experiments branching independently off `FinSc-SpaceTime`.
+4. **`FinSc-Physics` -> `FinSc-Action-Dynamics` (Intrinsic Physics Branch):** The observer-independent algebraic operator kernel (`Variational`, `GaugeSpin`, `Conservation`) and `FirstFiveTicks` `0D -> 3+1D` emergence trace, extended directly into the 91-law constructive physics & empirical catalog (`FinSc-Action-Dynamics`).
 
 Each library owns its own companion `*-Wiki` repository of literate proofs and `QuickCheck` suites, so changes to upper layers never invalidate lower-layer guarantees. That architectural discipline raises the foundational question of [Part 2 — Everything Is a Box]({% post_url 2026-12-19-everything-is-a-box-hereditary-multisets-and-polynumbers %}): what single mathematical object is expressive enough to build all four layers from scratch?

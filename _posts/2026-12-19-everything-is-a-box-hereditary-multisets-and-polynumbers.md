@@ -33,9 +33,9 @@ Polynomials are usually implemented as dense coefficient lists or symbolic expre
 In `FinSc-Box`, `PolyNumber` is not a new `data` type at all—it is literally `RecBox BoxInt`. Multiset union (`+`) adds polynomials, Cauchy convolution (`*`) multiplies them, `derivePoly` computes exact algebraic derivatives, and `recognizePolyNumber` certifies canonical non-negative monomial keys at the Sterling boundary. Better still, indexing `Box BoxInt` by the additive coordinate monoid `Space n` turns `Box BoxInt (Space n)` directly into the sparse multivariate polynomial ring $\mathbb{Z}[x_0, \dots, x_{n-1}]$ via `polyVar`—allowing downstream physical identities to be proved **universally for all symbolic inputs** via `QTT 0` kernel normalization (`Refl`) rather than merely tested on single numeric examples.
 
 <details>
-  <summary><strong>View Verified Idris 2 Source on GitHub: PolyNumber.idr (L15–L45)</strong> (click to expand)</summary>
+  <summary><strong>View Verified Idris 2 Source on GitHub: PolyNumber.idr (L16–L51)</strong> (click to expand)</summary>
   <br>
-  <script src="https://emgithub.com/embed-v2.js?target=https%3A%2F%2Fgithub.com%2Fjustinkelly-ie%2FFinSc-Box%2Fblob%2Fmain%2Fsrc%2FFinScBox%2FPolyNumber.idr%23L15-L45&style=atom-one-light&type=code&showBorder=on&showLineNumbers=on&showFileMeta=on&showFullPath=on&showCopy=on"></script>
+  <script src="https://emgithub.com/embed-v2.js?target=https%3A%2F%2Fgithub.com%2Fjustinkelly-ie%2FFinSc-Box%2Fblob%2Fmain%2Fsrc%2FFinScBox%2FPolyNumber.idr%23L16-L51&style=atom-one-light&type=code&showBorder=on&showLineNumbers=on&showFileMeta=on&showFullPath=on&showCopy=on"></script>
 </details>
 
 With `Box`, nested `Box`, and `PolyNumber` in place as pure domain-free algebra, [Part 3 — Geometry Generates Its Own Time]({% post_url 2026-12-20-geometry-generates-its-own-time-rational-spacetime-and-goh-fuel %}) shows how these multisets generate rational geometry, relativistic boosts, and intrinsic time without trigonometry or external clocks.
